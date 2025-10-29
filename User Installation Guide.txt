@@ -1,0 +1,56 @@
+User Installation Guide
+-----------------------
+1. System Requirements
+
+Python: 3.10 or higher
+
+RAM: Minimum 8 GB (recommended 16 GB)
+
+GPU: Optional (CUDA-enabled NVIDIA GPU for faster inference)
+
+OS: Windows / macOS / Linux
+
+2. Setup Instructions
+
+Step 1 – Clone or Extract the Project
+
+If downloaded as a ZIP, extract it to a folder (e.g., C:\VaricoseNet).
+
+	git clone https://github.com/<username>/VaricoseNet.git
+	cd VaricoseNet
+
+Step 2 – Install Dependencies
+
+	pip install -r requirements.txt
+
+3. Project Structure
+
+VaricoseNet/
+│
+├── app.py                     → Streamlit web application entry point
+├── requirements.txt            → Python dependencies
+│
+├── project_varicose_veins/     → Main project folder
+│   ├── data/                   → Image datasets (raw + processed)
+│   ├── notebooks/              → Day-wise development (Day 1–10)
+│   ├── results/                → Trained models, scalers, and evaluation plots
+│   └── report/                 → Project report and supporting docs
+│   
+└── README.md / USER_INSTALLATION.txt
+
+
+4. Running the Project
+a) To Reproduce Model Training:
+	Run the notebooks sequentially from Day-1 → Day-10
+
+b) To Launch the Streamlit App:
+	streamlit run app_gradcam_viewer.py
+Once launched, open the local URL (usually http://localhost:8501) in your browser.
+
+
+
+Credits
+-------
+Developed as part of the Pattern Recognition Systems coursework.
+Author: John Joseph Peter
+AI Design & Guidance: ChatGPT (OpenAI)
